@@ -754,10 +754,10 @@
     <nav>
         <div class="nav-left">
             <div class="nav-logo-icon">✈️</div>
-            <a href="index2.html" class="logo">TravelGenie<span style="color:var(--brand-orange)">Ai</span></a>
+            <a href="index.html" class="logo">TravelGenie<span style="color:var(--brand-orange)">Ai</span></a>
         </div>
         <div class="nav-center" id="nav-tabs" style="display: none;">
-            <a href="index2.html" class="nav-link">Home</a>
+            <a href="index.html" class="nav-link">Home</a>
             <button class="nav-link active" onclick="switchTab('itinerary', this)">Itinerary</button>
             <button class="nav-link" onclick="switchTab('stays', this)">Stays</button>
             <button class="nav-link" onclick="switchTab('packing', this)">Packing</button>
@@ -765,7 +765,7 @@
             <button class="nav-link" onclick="switchTab('budget', this)">Budget</button>
         </div>
         <div class="nav-right">
-            <a href="index2.html" class="btn-plan">Plan a Trip</a>
+            <a href="index.html" class="btn-plan">Plan a Trip</a>
         </div>
     </nav>
 
@@ -985,7 +985,7 @@
             const urlParams = new URLSearchParams(window.location.search);
             const tripId = urlParams.get('id');
 
-            if (!rawData && !tripId) { window.location.href = 'index2.html'; return; }
+            if (!rawData && !tripId) { window.location.href = 'index.html'; return; }
 
             // Safe logic for guest count
             if (llmData && llmData.destination) {
